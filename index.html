@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Charan Chegondi, AI Engineer</title>
+<meta name="description" content="Charan Chegondi is an AI Engineer in Hyderabad, India, building Generative AI, LLM and RAG solutions on Azure.">
+<meta name="claude:search" content="A restrained, classic single-page portfolio for an AI engineer: an elegant serif name and summary, an animated illustration of an emailed quote request becoming a validated quote, three result figures, a left-labelled layout with experience, selected projects, skills, education and contact. Quiet navy and brass details on white, with light and dark themes. Also known as a professional CV site, resume page or developer portfolio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Plan: quiet editorial CV. White paper, slate ink, navy actions, brass hairlines. Serif for the name and headings, grotesque for reading. Labels sit in a left margin column. */
+:root{--paper:#FBFBFA;--card:#FFFFFF;--ink:#0F172A;--muted:#5B6577;--line:#E3E5EA;--accent:#1F3A5F;--onaccent:#FFFFFF;--gold:#A8864F;--hl:rgba(168,134,79,.28);--serif:"Newsreader","Iowan Old Style","Palatino Linotype",Georgia,serif;--sans:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#0C121D;--card:#111A28;--ink:#E9ECF2;--muted:#9AA4B5;--line:#222D3F;--accent:#A9C1E8;--onaccent:#0C121D;--gold:#C9A96C;--hl:rgba(201,169,108,.3);color-scheme:dark}}
+:root[data-theme="dark"]{--paper:#0C121D;--card:#111A28;--ink:#E9ECF2;--muted:#9AA4B5;--line:#222D3F;--accent:#A9C1E8;--onaccent:#0C121D;--gold:#C9A96C;--hl:rgba(201,169,108,.3);color-scheme:dark}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,figure,dl,dd{margin:0}
+h1,h2,h3{text-wrap:balance}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding-inline:clamp(20px,5vw,48px)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:10;background:var(--paper);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 28px;padding-block:6px}
+.brand{padding:10px 0;font:500 1.15rem/1 var(--serif);letter-spacing:-.005em;text-decoration:none}
+.nav{display:flex;flex-wrap:wrap;gap:0 26px;font:500 .84rem/1 var(--sans);letter-spacing:.02em}
+.nav a{display:inline-block;padding:14px 0;color:var(--muted);text-decoration:none;transition:color .2s}
+.nav a:hover{color:var(--ink)}
+</style>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top">Charan Chegondi</a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<style>
+.hero{padding-block:clamp(56px,9vw,120px) clamp(52px,7vw,88px)}
+.eyebrow{display:flex;align-items:center;gap:14px;font:600 .74rem/1.5 var(--sans);letter-spacing:.15em;text-transform:uppercase;color:var(--muted)}
+.eyebrow::before{content:"";flex:none;width:44px;height:1px;background:var(--gold)}
+.name{margin-top:24px;font:400 clamp(3.1rem,9vw,6.6rem)/1.02 var(--serif);letter-spacing:-.025em}
+.name em{font-style:italic;font-weight:300}
+.sub{max-width:36rem;margin-top:22px;font:400 clamp(1.3rem,2.6vw,1.8rem)/1.35 var(--serif);color:var(--muted)}
+.about{max-width:41rem;margin-top:30px;font-size:1.06rem;line-height:1.8}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px;margin-top:38px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 28px;border:1px solid var(--accent);border-radius:2px;background:var(--accent);color:var(--onaccent);font:600 .9rem/1 var(--sans);letter-spacing:.03em;text-decoration:none;transition:background .2s,color .2s}
+.btn:hover{background:transparent;color:var(--accent)}
+.tlink{padding:6px 0;border-bottom:1px solid var(--gold);font:500 .92rem/1.2 var(--sans);text-decoration:none;transition:color .2s}
+.tlink:hover{color:var(--accent)}
+.rise{animation:rise .9s cubic-bezier(.2,.7,.2,1) backwards;animation-delay:var(--d,0s)}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}}
+@media (max-width:519px){.btn{width:100%}}
+</style>
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow rise">AI Engineer at Revalgo · Hyderabad, India</p>
+    <h1 class="name rise" style="--d:.1s">Charan <em>Chegondi</em></h1>
+    <p class="sub rise" style="--d:.2s">Generative AI, LLM and RAG solutions on Azure.</p>
+    <p class="about rise" style="--d:.3s">I'm an AI-focused software developer. At Revalgo, I build pipelines that read incoming emails and documents and turn them into quotes, purchase orders and sales orders with minimal human intervention. My toolkit spans Python, Azure OpenAI, Azure Functions, LangChain and Microsoft Graph API, and I integrate OAuth-based authentication, PowerShell automation and CI/CD pipelines into production-grade, cloud-native systems.</p>
+    <div class="actions rise" style="--d:.4s">
+      <a class="btn" href="#contact">Get in touch</a>
+      <a class="tlink" href="https://www.linkedin.com/in/CharanChegondi">LinkedIn</a>
+      <a class="tlink" href="mailto:charancherry35597@gmail.com">Email</a>
+    </div>
+  </div>
+</section>
+
+<style>
+.demo-sec{padding-block:0 clamp(52px,7vw,88px)}
+.demo{display:grid;grid-template-columns:minmax(0,1fr) 124px minmax(0,1fr);align-items:stretch;margin-top:28px}
+.win{position:relative;overflow:hidden;border:1px solid var(--line);border-radius:2px;background:var(--card);box-shadow:0 28px 52px -36px rgba(15,23,42,.5)}
+.win .bar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 18px;border-bottom:1px solid var(--line);font:600 .66rem/1.3 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.win .pad{padding:20px 22px 26px}
+.hdr{display:grid;grid-template-columns:68px minmax(0,1fr);gap:3px 10px;margin:0 0 16px;padding-bottom:14px;border-bottom:1px solid var(--line);font-size:.86rem;line-height:1.5}
+.hdr dt{color:var(--muted)}
+.hdr dd{overflow-wrap:anywhere}
+.mail p{font-size:1rem;line-height:1.85}
+mark{color:inherit}
+.m{padding:1px 3px;border-radius:1px;background:linear-gradient(var(--hl),var(--hl)) no-repeat 0 0/100% 100%}
+.file{display:inline-flex;align-items:center;gap:9px;margin-top:18px;padding:7px 11px;border:1px solid var(--line);font:500 .78rem/1 var(--sans);color:var(--muted)}
+.file::before{content:"";width:10px;height:13px;border:1.5px solid var(--muted);border-radius:1px}
+.row{display:grid;grid-template-columns:84px minmax(0,1fr);gap:10px;padding:10px 0;border-bottom:1px solid var(--line);font-size:.95rem;line-height:1.45}
+.row:last-of-type{border-bottom:0}
+.row .k{padding-top:3px;font:600 .66rem/1.3 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.row ul{margin:0;padding:0;list-style:none}
+.row li{display:flex;justify-content:space-between;gap:12px}
+.row li b{font-weight:600;font-variant-numeric:tabular-nums}
+.order .pad{padding-bottom:72px}
+.stamp{position:absolute;right:18px;bottom:18px;padding:8px 14px;border:2px solid var(--accent);border-radius:2px;color:var(--accent);font:600 .8rem/1 var(--sans);letter-spacing:.26em;text-transform:uppercase;transform:rotate(-6deg)}
+.link{position:relative;display:flex;align-items:center;justify-content:center;padding:0 8px}
+.link::before{content:"";position:absolute;top:50%;left:0;right:0;border-top:1px dashed var(--gold)}
+.link ol{position:relative;z-index:1;display:flex;flex-direction:column;gap:12px;margin:0;padding:12px 10px;list-style:none;background:var(--paper);font:600 .64rem/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.link li{display:flex;align-items:center;gap:8px}
+.link li::before{content:"";flex:none;width:9px;height:9px;border:1.5px solid var(--gold);border-radius:50%;background:var(--gold)}
+.demo-cap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 20px;margin-top:20px;color:var(--muted);font:500 .86rem/1.5 var(--sans)}
+.replay{min-height:36px;padding:0 16px;border:1px solid var(--line);border-radius:2px;background:transparent;color:var(--ink);font:500 .8rem/1 var(--sans);letter-spacing:.04em;cursor:pointer;transition:border-color .2s,color .2s}
+.replay:hover{border-color:var(--accent);color:var(--accent)}
+.play .m{animation:sweep .55s ease-out backwards;animation-delay:var(--d)}
+.play .link li{animation:lit .4s backwards;animation-delay:var(--d)}
+.play .link li::before{animation:dot .4s backwards;animation-delay:var(--d)}
+.play .row{animation:drise .5s cubic-bezier(.2,.7,.2,1) backwards;animation-delay:var(--d)}
+.play .stamp{animation:thump .5s cubic-bezier(.2,1.5,.4,1) backwards;animation-delay:4.9s}
+@keyframes sweep{from{background-size:0% 100%}}
+@keyframes lit{from{opacity:.3}}
+@keyframes dot{from{background:transparent}}
+@keyframes drise{from{opacity:0;transform:translateY(10px)}}
+@keyframes thump{from{opacity:0;transform:scale(2.2) rotate(-18deg)}}
+@media (max-width:899px){.demo{grid-template-columns:minmax(0,1fr)}.link{padding:22px 0}.link::before{display:none}.link ol{flex-direction:row;flex-wrap:wrap;justify-content:center;gap:10px 20px;padding:0;background:none}}
+</style>
+<section class="demo-sec" aria-label="Illustration of a pipeline">
+  <div class="wrap">
+    <p class="eyebrow">In practice · made-up sample data</p>
+    <div class="demo play" id="demo" role="img" aria-label="Illustration with made-up sample data: an emailed quote request is classified, parsed, extracted and validated, then becomes a finished quote.">
+      <div class="win mail">
+        <div class="bar"><span>Inbox</span><span>1 attachment</span></div>
+        <div class="pad">
+          <dl class="hdr"><dt>From</dt><dd>purchasing@northfield-builders.example</dd><dt>Subject</dt><dd>Quote request for site materials</dd></dl>
+          <p>Hi, please quote the following for the <mark class="m" style="--d:.6s">Northfield Road site</mark>: <mark class="m" style="--d:1s">40 × rebar 12 mm</mark>, <mark class="m" style="--d:1.4s">25 × anchor bolt M16</mark> and <mark class="m" style="--d:1.8s">10 × cement bags</mark>. We need delivery by <mark class="m" style="--d:2.2s">14 January</mark>.</p>
+          <span class="file">site-drawing.pdf</span>
+        </div>
+      </div>
+      <div class="link" aria-hidden="true">
+        <ol>
+          <li style="--d:2.7s">Classify</li>
+          <li style="--d:3.1s">Parse</li>
+          <li style="--d:3.5s">Extract</li>
+          <li style="--d:3.9s">Validate</li>
+        </ol>
+      </div>
+      <div class="win order">
+        <div class="bar"><span>Quote</span><span>Generated</span></div>
+        <div class="pad">
+          <div class="row" style="--d:4.1s"><span class="k">Customer</span><span>Northfield Builders</span></div>
+          <div class="row" style="--d:4.25s"><span class="k">Site</span><span>Northfield Road</span></div>
+          <div class="row" style="--d:4.4s"><span class="k">Items</span><ul><li><span>Rebar 12 mm</span><b>40</b></li><li><span>Anchor bolt M16</span><b>25</b></li><li><span>Cement bags</span><b>10</b></li></ul></div>
+          <div class="row" style="--d:4.55s"><span class="k">Delivery</span><span>By 14 January</span></div>
+          <div class="row" style="--d:4.7s"><span class="k">Checks</span><span>Quantities match the email</span></div>
+        </div>
+        <span class="stamp">Validated</span>
+      </div>
+    </div>
+    <div class="demo-cap"><span>A request comes in, a quote comes out. Every name and number here is invented.</span><button class="replay" id="replay" type="button">Replay</button></div>
+  </div>
+</section>
+
+<style>
+.figs-wrap{border-block:1px solid var(--line)}
+.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.figs>div{padding:40px 32px 40px 0}
+.figs>div+div{padding-left:32px;border-left:1px solid var(--line)}
+.figs b{display:block;font:300 clamp(3.2rem,6.5vw,4.8rem)/1 var(--serif);letter-spacing:-.025em;font-variant-numeric:lining-nums}
+.figs p{max-width:19rem;margin-top:12px;color:var(--muted);font-size:.96rem;line-height:1.55}
+.figs-note{padding:0 0 22px;font:600 .72rem/1.5 var(--sans);letter-spacing:.15em;text-transform:uppercase;color:var(--muted)}
+@media (max-width:759px){.figs{grid-template-columns:minmax(0,1fr)}.figs>div,.figs>div+div{padding:26px 0;border-left:0;border-top:1px solid var(--line)}.figs>div:first-child{border-top:0}}
+</style>
+<section class="figs-wrap" aria-label="Results at Revalgo">
+  <div class="wrap">
+    <div class="figs">
+      <div><b>30%</b><p>less user processing time for quotes, purchase orders and sales orders</p></div>
+      <div><b>40%</b><p>higher automation accuracy from refined prompt templates, system messages and chunking logic</p></div>
+      <div><b>25%</b><p>less effort reviewing AI-extracted data, through a validation feature I built</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.sec{scroll-margin-top:52px;padding-block:clamp(56px,8vw,96px);border-top:1px solid var(--line)}
+.figs-wrap+.sec{border-top:0}
+.sec .wrap{display:grid;grid-template-columns:190px minmax(0,1fr);gap:24px clamp(32px,6vw,88px)}
+.sec h2{padding-top:10px;font:600 .74rem/1.5 var(--sans);letter-spacing:.15em;text-transform:uppercase;color:var(--muted)}
+.role+.role{margin-top:60px;padding-top:56px;border-top:1px solid var(--line)}
+.role header{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 28px}
+.role h3{font:400 clamp(1.7rem,3vw,2.1rem)/1.2 var(--serif);letter-spacing:-.012em}
+.role .dates{font:500 .84rem/1.4 var(--sans);letter-spacing:.03em;color:var(--muted)}
+.role .meta{margin-top:4px;color:var(--muted);font-size:.98rem}
+.role ul{max-width:44rem;margin:24px 0 0;padding:0;list-style:none}
+.role li{position:relative;margin-bottom:.85em;padding-left:24px;line-height:1.7}
+.role li::before{content:"";position:absolute;left:0;top:.88em;width:11px;height:1px;background:var(--gold)}
+@media (max-width:819px){.sec .wrap{grid-template-columns:minmax(0,1fr);gap:20px}.sec h2{padding-top:0}}
+</style>
+<section class="sec" id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <div>
+      <article class="role">
+        <header><h3>Revalgo</h3><span class="dates">January 2025 to present</span></header>
+        <p class="meta">AI Engineer · Hyderabad, India</p>
+        <ul>
+          <li>Build and optimise LLM-driven automation pipelines for sales order processing, extracting and structuring data from incoming emails and documents through IMAP-based ingestion.</li>
+          <li>Integrated Azure OpenAI into production workflows with OAuth-based API authentication, to classify emails, parse documents and generate quotes, purchase orders and sales orders.</li>
+          <li>Built serverless document processing on Azure Functions and Microsoft Graph API, with OCR, PDF parsing (PyMuPDF) and fallback logic using Azure Document Intelligence.</li>
+          <li>Deployed and fine-tuned language models on Azure AI Foundry with domain-specific datasets, to improve extraction accuracy on construction-industry documents.</li>
+          <li>Refined prompt templates, system messages and chunking logic for complex construction documents.</li>
+          <li>Built a validation feature with data accuracy and consistency checks, aligned with operational governance practices.</li>
+          <li>Traced a customer onboarding failure to the underlying pipeline behaviour through root cause analysis, then shipped a fix that restored service.</li>
+          <li>Write RFCs and technical design documents for new features, and take part in peer design and code reviews.</li>
+        </ul>
+      </article>
+      <article class="role">
+        <header><h3>Avasoft</h3><span class="dates">February 2024 to November 2024</span></header>
+        <p class="meta">Software Engineer · Chennai, India</p>
+        <ul>
+          <li>Designed and developed custom SPFx web parts with React and REST APIs for SharePoint-based intranet portals, integrating Microsoft Graph API and OAuth-based authentication.</li>
+          <li>Built a Q&amp;A bot in Microsoft Copilot Studio, connected to SharePoint, so employees can ask about internal documentation in conversation.</li>
+          <li>Automated workflows with Power Automate and PowerShell scripting, cutting manual effort across internal platforms.</li>
+          <li>Worked with cross-functional engineering and product teams on tenant-facing solutions for clients and internal products, documenting requirements and technical decisions before building.</li>
+          <li>Brought prompt engineering techniques into production projects.</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.pc{display:flex;flex-direction:column;padding:clamp(24px,3vw,36px);border:1px solid var(--line);background:var(--card);transition:border-color .25s,box-shadow .25s,transform .25s}
+.pc:hover{border-color:var(--gold);box-shadow:0 22px 44px -28px rgba(15,23,42,.4);transform:translateY(-2px)}
+.pc h3{font:400 clamp(1.5rem,2.6vw,1.85rem)/1.2 var(--serif);letter-spacing:-.01em}
+.pc .about2{margin-top:14px;line-height:1.7}
+.pc ul{margin:18px 0 0;padding:0;list-style:none;color:var(--muted);font-size:.96rem;line-height:1.6}
+.pc li{position:relative;margin-bottom:.5em;padding-left:20px}
+.pc li::before{content:"";position:absolute;left:0;top:.8em;width:10px;height:1px;background:var(--gold)}
+.stack{margin-top:auto;padding-top:22px}
+.stack p{padding-top:16px;border-top:1px solid var(--line);font:500 .78rem/1.7 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+@media (max-width:899px){.cards{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="projects">
+  <div class="wrap">
+    <h2>Selected projects</h2>
+    <div class="cards">
+      <article class="pc">
+        <h3>Intelligent Document Processing System</h3>
+        <p class="about2">An end-to-end pipeline that extracts data from unstructured and semi-structured quotation documents and forms, then renders standardised PDFs from the result.</p>
+        <ul>
+          <li>Normalises OCR and LLM output so it stays consistent and usable downstream.</li>
+          <li>Generates PDFs from Jinja2 templates.</li>
+          <li>FastAPI REST endpoints orchestrate extraction, transformation and rendering.</li>
+          <li>Containerised with Docker for reproducible deployment.</li>
+        </ul>
+        <div class="stack"><p>OCR · LLMs · FastAPI · Jinja2 · Docker</p></div>
+      </article>
+      <article class="pc">
+        <h3>Diabetes Prediction Model</h3>
+        <p class="about2">A machine learning classifier that predicts diabetes risk from patient health parameters.</p>
+        <ul>
+          <li>Cleaned, preprocessed and scaled the data to improve reliability.</li>
+          <li>Trained several algorithms and chose the best on accuracy, precision, recall and F1-score.</li>
+          <li>Built a reproducible training and validation pipeline.</li>
+          <li>Analysed feature importance to see which factors drive the prediction.</li>
+        </ul>
+        <div class="stack"><p>Classification · Preprocessing · Model evaluation</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
+.skl div{display:grid;grid-template-columns:200px minmax(0,1fr);gap:6px 32px;padding:20px 0;border-top:1px solid var(--line)}
+.skl div:first-child{border-top:0;padding-top:0}
+.skl dt{padding-top:3px;font:600 .74rem/1.6 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.skl dd{line-height:1.85}
+.skl dd span{white-space:nowrap}
+.skl dd span.long{white-space:normal}
+.skl dd span:not(:last-child)::after{content:"·";margin:0 .2em 0 .55em;color:var(--gold);font-weight:700}
+@media (max-width:719px){.skl div{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <dl class="skl">
+      <div><dt>AI and ML</dt><dd><span>Hugging Face Transformers</span> <span>LangChain</span> <span>Azure OpenAI</span> <span class="long">Azure AI Foundry (deployment and fine-tuning)</span> <span>Microsoft Copilot Studio</span> <span>Google AI Studio</span> <span>OCR</span> <span>Data processing</span> <span>Prompt engineering</span></dd></div>
+      <div><dt>Cloud and backend</dt><dd><span>Azure Functions</span> <span>Microsoft Graph API</span> <span>OAuth</span> <span>IMAP and email protocols</span> <span>FastAPI</span> <span>REST APIs</span> <span>GraphQL</span> <span>Logic Apps</span> <span>Azure Document Intelligence</span></dd></div>
+      <div><dt>Automation and DevOps</dt><dd><span>PowerShell scripting</span> <span>Power Automate</span> <span>GitHub Actions</span> <span>CI/CD</span> <span>Automation frameworks</span></dd></div>
+      <div><dt>Containers and storage</dt><dd><span>Docker</span> <span>Azure Blob Storage</span> <span>Azure Containers</span></dd></div>
+      <div><dt>Languages and libraries</dt><dd><span>Python</span> <span>React (SPFx)</span> <span>PyMuPDF</span> <span>Jinja2</span></dd></div>
+      <div><dt>Tools</dt><dd><span>n8n</span> <span>Postman</span> <span>Jira</span> <span>Codex</span> <span>Cursor</span></dd></div>
+    </dl>
+  </div>
+</section>
+
+<style>
+.edu{margin:0;padding:0;list-style:none}
+.edu li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 28px;padding:22px 0;border-top:1px solid var(--line)}
+.edu li:first-child{border-top:0;padding-top:0}
+.edu strong{font:400 1.3rem/1.3 var(--serif)}
+.edu .d{color:var(--muted);font-size:.96rem}
+.edu .yrs{grid-row:1 / span 2;grid-column:2;align-self:start;padding-top:5px;font:500 .84rem/1.4 var(--sans);letter-spacing:.03em;color:var(--muted);white-space:nowrap}
+.langs{margin-top:20px;padding-top:22px;border-top:1px solid var(--line);color:var(--muted)}
+.langs strong{margin-right:.6em;font:600 .74rem/1.6 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.langs span{color:var(--ink)}
+@media (max-width:519px){.edu li{grid-template-columns:minmax(0,1fr)}.edu .yrs{grid-row:auto;grid-column:1;padding-top:2px}}
+</style>
+<section class="sec" id="education">
+  <div class="wrap">
+    <h2>Education</h2>
+    <div>
+      <ul class="edu">
+        <li><strong>Bharath Institute of Higher Education and Research</strong><span class="d">B.Tech in Computer Science with AI and ML · Chennai, Tamil Nadu</span><span class="yrs">2020 to 2024</span></li>
+        <li><strong>Narayana Junior College</strong><span class="d">Intermediate (MPC) · Kurnool, Andhra Pradesh</span><span class="yrs">2018 to 2020</span></li>
+        <li><strong>Viswa Bharathi High School</strong><span class="d">Secondary education · Gadwal, Telangana</span><span class="yrs">2018</span></li>
+      </ul>
+      <p class="langs"><strong>Languages</strong><span>Telugu, Hindi, English, Tamil</span></p>
+    </div>
+  </div>
+</section>
+
+<style>
+.contact .lead2{max-width:30rem;font:300 clamp(1.7rem,3.4vw,2.4rem)/1.25 var(--serif);letter-spacing:-.015em}
+.rows{margin:36px 0 0;padding:0;list-style:none;max-width:42rem}
+.rows li{display:grid;grid-template-columns:120px minmax(0,1fr) auto;align-items:center;gap:6px 18px;padding:18px 0;border-top:1px solid var(--line)}
+.rows li:last-child{border-bottom:1px solid var(--line)}
+.rows .k{font:600 .72rem/1.4 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.rows .v{font:400 clamp(1.1rem,2.2vw,1.35rem)/1.3 var(--serif);overflow-wrap:anywhere}
+.rows a.v{justify-self:start;text-decoration:none;border-bottom:1px solid var(--gold);padding-bottom:1px;transition:color .2s}
+.rows a.v:hover{color:var(--accent)}
+.rows .sm{display:block;margin-top:6px;font:500 .84rem/1.4 var(--sans);color:var(--muted)}
+.rows .sm a{color:var(--muted);text-underline-offset:3px}
+.rows .sm a:hover{color:var(--accent)}
+.cp{min-height:34px;padding:0 14px;border:1px solid var(--line);border-radius:2px;background:transparent;color:var(--ink);font:500 .78rem/1 var(--sans);letter-spacing:.04em;cursor:pointer;transition:border-color .2s,color .2s}
+.cp:hover{border-color:var(--accent);color:var(--accent)}
+@media (max-width:559px){.rows li{grid-template-columns:minmax(0,1fr) auto}.rows .k{grid-column:1 / -1}}
+</style>
+<section class="sec contact" id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <div>
+      <p class="lead2">The easiest way to reach me is by email or LinkedIn.</p>
+      <ul class="rows">
+        <li><span class="k">Email</span><a class="v" id="v-mail" href="mailto:charancherry35597@gmail.com">charancherry35597@gmail.com</a><button class="cp" type="button" data-copy="charancherry35597@gmail.com" data-target="v-mail">Copy</button></li>
+        <li><span class="k">LinkedIn</span><a class="v" href="https://www.linkedin.com/in/CharanChegondi">linkedin.com/in/CharanChegondi</a><span></span></li>
+        <li><span class="k">Based in</span><span class="v">Hyderabad, India</span><span></span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<style>
+.foot{border-top:1px solid var(--line);padding-block:26px 44px;font:500 .8rem/1.6 var(--sans);letter-spacing:.03em;color:var(--muted)}
+.foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px}
+</style>
+<footer class="foot">
+  <div class="wrap"><span>Chegondi Sai Venkata Sri Charan</span><span>Hyderabad, India</span></div>
+</footer>
+
+<script>
+(function () {
+  var demo = document.getElementById('demo'), rp = document.getElementById('replay');
+  if (demo && rp) rp.addEventListener('click', function () {
+    demo.classList.remove('play'); void demo.offsetWidth; demo.classList.add('play');
+  });
+})();
+document.querySelectorAll('[data-copy]').forEach(function (b) {
+  b.addEventListener('click', function () {
+    var text = b.getAttribute('data-copy'), label = b.textContent;
+    function done(msg) { b.textContent = msg; setTimeout(function () { b.textContent = label; }, 1600); }
+    function fail() {
+      var el = document.getElementById(b.getAttribute('data-target'));
+      if (el) { var r = document.createRange(); r.selectNodeContents(el); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }
+      done('Select, then copy');
+    }
+    try { navigator.clipboard.writeText(text).then(function () { done('Copied'); }, fail); } catch (e) { fail(); }
+  });
+});
+</script>
+</body>
+</html>
